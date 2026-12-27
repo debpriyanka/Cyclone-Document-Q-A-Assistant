@@ -1,0 +1,508 @@
+172-65231MA-03 (DC7)   6 October 2021 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cyclone Separator 
+DC7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Copyright © 2021 by TLV CO., LTD. 
+All rights reserved
+
+ 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+1 
+Contents 
+ 
+Introduction ....................................................................... 1 
+Safety Considerations ....................................................... 2 
+Specifications .................................................................... 4 
+Configuration ..................................................................... 4 
+Installation ......................................................................... 5 
+Troubleshooting ................................................................ 6 
+TLV EXPRESS LIMITED WARRANTY ............................. 7 
+Service .............................................................................. 9 
+ 
+ 
+ 
+Introduction 
+ 
+Thank you for purchasing the TLV cyclone separator. 
+ 
+This product has been thoroughly inspected before being shipped from the 
+factory. When the product is delivered, before doing anything else, check the 
+specifications and external appearance to make sure nothing is out of the 
+ordinary. Also be sure to read this manual carefully before use and follow the 
+instructions to be sure of using the product properly. 
+ 
+For use on steam and air mains and branches, the separator is a welded-unit 
+construction cyclone separator that uses centrifugal force to separate 
+condensate from air or steam in piping lines. 
+ 
+If detailed instructions for special order specifications or options not contained 
+in this manual are required, please contact TLV for full details. 
+ 
+This instruction manual is intended for use with the model(s) listed on the 
+front cover. It is necessary not only for installation but for subsequent 
+maintenance and troubleshooting. Please keep it in a safe place for future 
+reference. 
+ 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+2 
+Safety Considerations 
+ Read this section carefully before use and be sure to follow the instructions. 
+ Installation, inspection, maintenance, repairs, disassembly, adjustment and 
+valve opening/closing should be carried out only by trained maintenance 
+personnel. 
+ The precautions listed in this manual are designed to ensure safety and 
+prevent equipment damage and personal injury. For situations that may 
+occur as a result of erroneous handling, three different types of cautionary 
+items are used to indicate the degree of urgency and the scale of potential 
+damage and danger: DANGER, WARNING and CAUTION. 
+ The three types of cautionary items above are very important for safety: be 
+sure to observe all of them as they relate to installation, use, maintenance, 
+and repair. Furthermore, TLV accepts no responsibility for any accidents or 
+damage occurring as a result of failure to observe these precautions. 
+ 
+Symbols 
+ Indicates a DANGER, WARNING or CAUTION item. 
+ 
+Indicates an urgent situation which poses a threat of death or 
+serious injury 
+ Indicates that there is a potential threat of death or serious injury 
+ 
+Indicates that there is a possibility of injury or equipment / 
+product damage 
+ 
+ 
+DO NOT use for toxic, flammable or otherwise hazardous 
+fluids. 
+This product is a separator for steam or air that separates and 
+discharges condensate from steam or air piping systems. Use 
+only for steam, air and/or condensate. This product is for 
+intended use only. Improper use may result in such hazards as 
+damage to the product or malfunctions that may lead to serious 
+accidents. 
+ 
+Install properly and DO NOT use this product outside the 
+recommended operating pressure, temperature and other 
+specification ranges. 
+Improper use may result in such hazards as damage to the 
+product or malfunctions that may lead to serious accidents. 
+Local regulations may restrict the use of this product to below 
+the conditions quoted. 
+Use hoisting equipment for heavy objects (weighing 
+approximately 20 kg (44 lb) or more). 
+Failure to do so may result in back strain or other injury if the 
+object should fall. 
+Safety considerations continued on the next page   
+ DANGER 
+ WARNING 
+ CAUTION 
+ WARNING 
+ CAUTION 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+3 
+ 
+Take measures to prevent people from coming into direct 
+contact with product outlets. 
+Failure to do so may result in burns or other injury from the 
+discharge of fluids. 
+NEVER attempt to modify this product in any way. 
+Failure to observe this precaution may result in damage to the 
+product and burns or other injury due to malfunction or the 
+discharge of fluids. 
+Do not use excessive force when connecting threaded 
+pipes to the product. 
+Over-tightening may cause breakage leading to fluid discharge, 
+which may cause burns or other injury. 
+Use only under conditions in which no freeze-up will occur. 
+Freezing may damage the product, leading to fluid discharge, 
+which may cause burns or other injury. 
+Use only under conditions in which no water hammer will 
+occur. 
+The impact of water hammer may damage the product, leading 
+to fluid discharge, which may cause burns or other injury. 
+ CAUTION 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+4 
+Specifications 
+ 
+ 
+Install properly and DO NOT use this product outside the recommended 
+operating pressure, temperature and other specification ranges. 
+Improper use may result in such hazards as damage to the product or 
+malfunctions which may lead to serious accidents. Local regulations 
+may restrict the use of this product to below the conditions quoted. 
+CAUTION 
+ 
+ 
+Use only under conditions in which no freeze-up will occur. Freezing 
+may damage the product, leading to fluid discharge, which may cause 
+burns or other injury. 
+CAUTION 
+ 
+Refer to the product nameplate for detailed specifications. 
+ 
+ 
+*Maximum allowable pressure (PMA) and maximum allowable temperature (TMA) are 
+PRESSURE SHELL DESIGN CONDITIONS, NOT OPERATING CONDITIONS. 
+**Valve No. is displayed for products with options. This item is omitted from the nameplate when 
+there are no options. 
+ 
+ 
+Configuration 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+No. Name 
+1 Body 
+2 Separator 
+3 Separator Body 
+4 Under Cover 
+5 Baffle 
+6 Nameplate 
+ 
+ 
+DO NOT use for toxic, flammable or otherwise hazardous fluids.
+This product is a separator for steam or air that separates and 
+discharges condensate from steam or air piping systems. Use only for 
+steam, air and/or condensate. This product is for intended use only. 
+Improper use may result in such hazards as damage to the product or 
+malfunctions that may lead to serious accidents.
+WARNING
+Model
+Production Lot No.
+Maximum Allowable
+Temperature (TMA)*
+Maximum Operating
+Temperature (TMO)
+Nominal Diameter
+Maximum Allowable
+Pressure*
+Maximum Operating
+Pressure
+Valve No.**
+Separator Outlet
+Condensate Outlet
+Separator Outlet
+Air/Steam Trap
+Outlet
+Condensate
+Outlet
+Separator Outlet
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+5 
+Installation 
+ 
+ 
+Install properly and DO NOT use this product outside the recommended 
+operating pressure, temperature and other specification ranges. 
+Improper use may result in such hazards as damage to the product or 
+malfunctions which may lead to serious accidents. Local regulations 
+may restrict the use of this product to below the conditions quoted. 
+CAUTION 
+ 
+ 
+Use hoisting equipment for heavy objects (weighing approximately 
+20 kg (44 lb) or more). Failure to do so may result in back strain or other 
+injury if the object should fall. 
+CAUTION 
+ 
+ 
+Take measures to prevent people from coming into direct contact with 
+product outlets. Failure to do so may result in burns or other injury from 
+the discharge of fluids. 
+CAUTION 
+ 
+ 
+Do not use excessive force when connecting threaded pipes to the 
+product. Over-tightening may cause breakage leading to fluid 
+discharge, which may cause burns or other injury. 
+CAUTION 
+Installation, inspection, maintenance, repairs, disassembly, adjustment and valve 
+opening/closing should be carried out only by trained maintenance personnel. 
+1. Before installation, be sure to remove all protective seals. 
+2. Before installing the product, blow out the inlet piping to remove any piping 
+scraps, dirt and oil. Close the inlet valve after blowdown. 
+3. Install the product at the point on the piping where the separation of condensate 
+will have the greatest effect on efficiency. For example, on a steam or air main or 
+branch at the inlet of equipment requiring high-quality dry steam or air. 
+4. Install the product so the arrow on the product is pointing in the direction of flow. 
+5. The product should be inclined no more than 10° horizontally and front-to-back. 
+6. Install an air trap or steam trap at the condensate outlet. Use of the TLV free float 
+type trap is advised. 
+7. To facilitate inspection and maintenance, install a union at the condensate outlet 
+and ensure that there is sufficient space for maintenance. 
+8. Open the inlet valve and outlet valves and check to make sure that the product 
+functions properly.  
+If there is a problem, determine the cause using the “Troubleshooting” section in this 
+manual. 
+Tolerance Angle for Installation: 10° 
+  
+Make sure the product is installed with 
+the raised TLV lettering on the body 
+horizontal. 
+DO NOT use for toxic, flammable or otherwise hazardous fluids.
+This product is a separator for steam or air that separates and 
+discharges condensate from steam or air piping systems. Use only for 
+steam, air and/or condensate. This product is for intended use only. 
+Improper use may result in such hazards as damage to the product or 
+malfunctions that may lead to serious accidents.
+WARNING
+
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+6 
+Troubleshooting 
+When the product fails to operate properly, use the following table to locate the 
+cause and remedy. 
+Problem Cause Remedy 
+Water is mixed in with 
+the steam or air from 
+the separator outlet 
+Steam/air flow velocity is too 
+high 
+Take steps necessary to lower 
+the steam/air flow velocity 
+Improper installation Correct the installation 
+ 
+ 
+  
+ 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+7 
+TLV EXPRESS LIMITED WARRANTY 
+Subject to the limitations set forth below, TLV CO., LTD., a Japanese corporation 
+(“TLV”), warrants that products which are sold by it, TLV International Inc. (“TII”) or 
+one of its group companies excluding TLV Corporation (a corporation of the United 
+States of America), (hereinafter the “Products”) are designed and manufactured by 
+TLV, conform to the specifications published by TLV for the corresponding part 
+numbers (the “Specifications”) and are free from defective workmanship and 
+materials. The party from whom the Products were purchased shall be known 
+hereinafter as the “Seller”. With regard to products or components manufactured by 
+unrelated third parties (the “Components”), TLV provides no warranty other than the 
+warranty from the third party manufacturer(s), if any. 
+Exceptions to Warranty 
+This warranty does not cover defects or failures caused by: 
+1. improper shipping, installation, use, handling, etc., by persons other than TLV, 
+TII or TLV group company personnel, or service representatives authorized by 
+TLV; or 
+2. dirt, scale or rust, etc.; or 
+3. improper disassembly and reassembly, or inadequate inspection and 
+maintenance by persons other than TLV or TLV group company personnel, or 
+service representatives authorized by TLV; or 
+4. disasters or forces of nature or Acts of God; or 
+5. abuse, abnormal use, accidents or any other cause beyond the control of TLV, 
+TII or TLV group companies; or 
+6. improper storage, maintenance or repair; or 
+7. operation of the Products not in accordance with instructions issued with the 
+Products or with accepted industry practices; or 
+8. use for a purpose or in a manner for which the Products were not intended; or 
+9. use of the Products in a manner inconsistent with the Specifications; or 
+10. use of the Products with Hazardous Fluids (fluids other than steam, air, water, 
+nitrogen, carbon dioxide and inert gases (helium, neon, argon, krypton, xenon 
+and radon)); or 
+11. failure to follow the instructions contained in the TLV Instruction Manual for the 
+Product. 
+Duration of Warranty 
+This warranty is effective for a period of one (1) year after delivery of Products to the 
+first end user. Notwithstanding the foregoing, asserting a claim under this warranty 
+must be brought within three (3) years after the date of delivery to the initial buyer if 
+not sold initially to the first end user. 
+ANY IMPLIED WARRANTIES NOT NEGATED HEREBY WHICH MAY ARISE BY 
+OPERATION OF LAW, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY 
+AND FITNESS FOR A PARTICULAR PURPOSE AND ANY EXPRESS WARRANTIES NOT 
+NEGATED HEREBY, ARE GIVEN SOLELY TO THE INITIAL BUYER AND ARE LIMITED IN 
+DURATION TO ONE (1) YEAR FROM THE DATE OF SHIPMENT BY THE SELLER. 
+Exclusive Remedy 
+THE EXCLUSIVE REMEDY UNDER THIS WARRANTY, UNDER ANY EXPRESS 
+WARRANTY OR UNDER ANY IMPLIED WARRANTIES NOT NEGATED HEREBY 
+(INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A 
+PARTICULAR PURPOSE), IS REPLACEMENT; PROVIDED: (a) THE CLAIMED DEFECT IS 
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+8 
+REPORTED TO THE SELLER IN WRITING WITHIN THE WARRANTY PERIOD, INCLUDING 
+A DETAILED WRITTEN DESCRIPTION OF THE CLAIMED DEFECT AND HOW AND WHEN 
+THE CLAIMED DEFECTIVE PRODUCT WAS USED; AND (b) THE CLAIMED DEFECTIVE 
+PRODUCT AND A COPY OF THE PURCHASE INVOICE IS RETURNED TO THE SELLER, 
+FREIGHT AND TRANSPORTATION COSTS PREPAID, UNDER A RETURN MATERIAL 
+AUTHORIZATION AND TRACKING NUMBER ISSUED BY THE SELLER. ALL LABOR 
+COSTS, SHIPPING COSTS, AND TRANSPORTATION COSTS ASSOCIATED WITH THE 
+RETURN OR REPLACEMENT OF THE CLAIMED DEFECTIVE PRODUCT ARE SOLELY 
+THE RESPONSIBILITY OF BUYER OR THE FIRST END USER. THE SELLER RESERVES 
+THE RIGHT TO INSPECT ON THE FIRST END USER’S SITE ANY PRODUCTS CLAIMED 
+TO BE DEFECTIVE BEFORE ISSUING A RETURN MATERIAL AUTHORIZATION. SHOULD 
+SUCH INSPECTION REVEAL, IN THE SELLER’S REASONABLE DISCRETION, THAT THE 
+CLAIMED DEFECT IS NOT COVERED BY THIS WARRANTY, THE PARTY ASSERTING 
+THIS WARRANTY SHALL PAY THE SELLER FOR THE TIME AND EXPENSES RELATED 
+TO SUCH ON-SITE INSPECTION. 
+Exclusion of Consequential and Incidental Damages 
+IT IS SPECIFICALLY ACKNOWLEDGED THAT THIS WARRANTY, ANY OTHER EXPRESS 
+WARRANTY NOT NEGATED HEREBY, AND ANY IMPLIED WARRANTY NOT NEGATED 
+HEREBY, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS 
+FOR A PARTICULAR PURPOSE, DO NOT COVER, AND NEITHER TLV, TII NOR ITS TLV 
+GROUP COMPANIES WILL IN ANY EVENT BE LIABLE FOR, INCIDENTAL OR 
+CONSEQUENTIAL DAMAGES, INCLUDING, BUT NOT LIMITED TO LOST PROFITS, THE 
+COST OF DISASSEMBLY AND SHIPMENT OF THE DEFECTIVE PRODUCT, INJURY TO 
+OTHER PROPERTY, DAMAGE TO BUYER’S OR THE FIRST END USER’S PRODUCT, 
+DAMAGE TO BUYER’S OR THE FIRST END USER’S PROCESSES, LOSS OF USE, OR 
+OTHER COMMERCIAL LOSSES. WHERE, DUE TO OPERATION OF LAW, 
+CONSEQUENTIAL AND INCIDENTAL DAMAGES UNDER THIS WARRANTY, UNDER ANY 
+OTHER EXPRESS WARRANTY NOT NEGATED HEREBY OR UNDER ANY IMPLIED 
+WARRANTY NOT NEGATED HEREBY (INCLUDING THE IMPLIED WARRANTIES OF 
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE) CANNOT BE 
+EXCLUDED, SUCH DAMAGES ARE EXPRESSLY LIMITED IN AMOUNT TO THE 
+PURCHASE PRICE OF THE DEFECTIVE PRODUCT. THIS EXCLUSION OF 
+CONSEQUENTIAL AND INCIDENTAL DAMAGES, AND THE PROVISION OF THIS 
+WARRANTY LIMITING REMEDIES HEREUNDER TO REPLACEMENT, ARE INDEPENDENT 
+PROVISIONS, AND ANY DETERMINATION THAT THE LIMITATION OF REMEDIES FAILS 
+OF ITS ESSENTIAL PURPOSE OR ANY OTHER DETERMINATION THAT EITHER OF THE 
+ABOVE REMEDIES IS UNENFORCEABLE, SHALL NOT BE CONSTRUED TO MAKE THE 
+OTHER PROVISIONS UNENFORCEABLE. 
+Exclusion of Other Warranties 
+THIS WARRANTY IS IN LIEU OF ALL OTHER WARRANTIES, EXPRESS OR IMPLIED, 
+AND ALL OTHER WARRANTIES, INCLUDING BUT NOT LIMITED TO THE IMPLIED 
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, 
+ARE EXPRESSLY DISCLAIMED. 
+Severability 
+Any provision of this warranty which is invalid, prohibited or unenforceable in any 
+jurisdiction shall, as to such jurisdiction, be ineffective to the extent of such invalidity, 
+prohibition or unenforceability without invalidating the remaining provisions hereof, 
+and any such invalidity, prohibition or unenforceability in any such jurisdiction shall 
+not invalidate or render unenforceable such provision in any other jurisdiction.  
+ 
+172-65231MA-03 (DC7)   6 Oct 2021 
+9 
+Service 
+For Service or Technical Assistance: Contact your TLV representative or your regional TLV office. 
+In Europe: 
+ 
+Daimler-Benz-Straße 16-18, 74915 Waibstadt, Germany 
+Tel: 
+Fax: 
+[49]-(0)7263-9150-0 
+[49]-(0)7263-9150-50    
+ 
+Units 7 & 8, Furlong Business Park, Bishops Cleeve, Gloucestershire GL52 
+8TW, U.K. 
+Tel: 
+Fax: 
+[44]-(0)1242-227223 
+[44]-(0)1242-223077    
+ 
+Parc d’Ariane 2, bât. C, 290 rue Ferdinand Perrier, 69800 Saint Priest, 
+France 
+Tel: 
+Fax: 
+33–(0)4-72482222 
+[33]-(0)4-72482220 
+In North America: 
+ 
+13901 South Lakes Drive, Charlotte, NC 28273-6790, U.S.A. 
+Tel: 
+Fax: 
+[1]-704-597-9070 
+[1]-704-583-1610 
+In Mexico and Latin America: 
+ 
+Av. Jesús del Monte 39-B-1001, Col. Hda. de las Palmas, Huixquilucan, 
+Edo. de México, 52763, Mexico 
+Tel: 
+Fax: 
+[52]-55-5359-7949 
+[52]-55-5359-7585 
+In Oceania: 
+ 
+Unit 8, 137-145 Rooks Road, Nunawading, Victoria 3131, Australia 
+Tel: 
+Fax: 
+[61]-(0)3-9873 5610 
+[61]-(0)3-9873 5010 
+In East Asia: 
+ 
+36 Kaki Bukit Place, #02-01/02, Singapore 416214 
+Tel: 
+Fax: 
+[65]-6747 4600 
+[65]-6742 0345    
+ 
+Room 5406, No. 103 Cao Bao Road, Shanghai, China 200233 
+Tel: 
+Fax: 
+[86]-(0)21-6482-8622 
+[86]-(0)21-6482-8623    
+ 
+No.16, Jalan MJ14, Taman Industri Meranti Jaya, 47120 Puchong, 
+Selangor, Malaysia 
+Tel: 
+Fax: 
+[60]-3-8065-2928 
+[60]-3-8065-2923    
+ 
+252/94 (K-L) 17th Floor, Muang Thai-Phatra Complex Tower B, 
+Rachadaphisek Road, Huaykwang, Bangkok 10310, Thailand 
+Tel: 
+Fax: 
+[66]-2-693-3799 
+[66]-2-693-3979    
+ 
+#302-1 Bundang Technopark B, 723 Pangyo-ro, Bundang, Seongnam, 
+Gyeonggi, 13511, Korea 
+Tel: 
+Fax: 
+[82]-(0)31-726-2105 
+[82]-(0)31-726-2195 
+In the Middle East: 
+ 
+Building 2W, No. M002, PO Box 371684, Dubai Airport Free Zone, Dubai, UAE Email: sales-me@tlv.co.jp 
+In Other Countries: 
+ 
+881 Nagasuna, Noguchi, Kakogawa, Hyogo 675-8511, Japan 
+Tel: 
+Fax: 
+[81]-(0)79-427-1818 
+[81]-(0)79-425-1167 
+Manufacturer: 
+ 
+881 Nagasuna, Noguchi, Kakogawa, Hyogo 675-8511, Japan 
+Tel: 
+Fax: 
+[81]-(0)79-422-1122 
+[81]-(0)79-422-0112 
+ 
